@@ -65,7 +65,7 @@ function SendInput() {
         () => {
           getDownloadURL(uploadTask.snapshot.ref).then(async (downloadURL) => {
             await updateDoc(doc(db, "chats", data.chatId), {
-              messages: arrayUnion({
+              message: arrayUnion({
                 id: uuid(),
                 text: text === "" ? "photo" : text,
                 senderId: currentUser.uid,
