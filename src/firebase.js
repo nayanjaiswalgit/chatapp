@@ -4,7 +4,7 @@ import { getAuth } from "firebase/auth";
 import { getStorage } from "firebase/storage";
 import { getFirestore } from "firebase/firestore";
 const firebaseConfig = {
-  apiKey: "REMOVED_API_KEY",
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
   authDomain: "chitchat-nayan.firebaseapp.com",
   databaseURL: "https://chitchat-nayan-default-rtdb.firebaseio.com",
   projectId: "chitchat-nayan",
